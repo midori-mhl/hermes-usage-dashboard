@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-31T09:02:06+09:00",
-  "generated_at": "2026-12-31T09:02:06+09:00",
-  "total_tokens": 8951173500,
-  "html_sha256": "03d9946095191ae1425cb1d56e8dc286304ab42a97d1ae33e132308b25e2a3d2",
+  "version": "2027-01-01T09:02:30+09:00",
+  "generated_at": "2027-01-01T09:02:30+09:00",
+  "total_tokens": 8858893832,
+  "html_sha256": "ab3da6a2aada7fa3f83580fdf538489721f5f40c951522b160600d6e73ce0b16",
   "schema_version": 4
 }
